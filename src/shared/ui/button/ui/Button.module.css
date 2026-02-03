@@ -1,0 +1,21 @@
+button {
+    height: 48px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    outline: none;
+}
+
+.primary {
+    color: #fff;
+    background-color: #6A0BFF;
+    border-radius: 12px;
+    width: 170px;
+}
+
+.secondary{
+    color: #6A0BFF;
+    background-color: #fff;
+    width: 30px;
+}

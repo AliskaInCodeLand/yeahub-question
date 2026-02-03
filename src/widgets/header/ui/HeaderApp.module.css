@@ -1,0 +1,91 @@
+.container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 0 24px;
+}
+
+.logoContainer {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.desktopMenu {
+    display: flex;
+    gap: 24px;
+}
+
+.tabletMenu .selectWrapper {
+    position: relative;
+    display: inline-block;
+}
+
+.select {
+    padding: 8px 32px 8px 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    cursor: pointer;
+    width: 100%;
+    box-sizing: border-box;
+    font-family: inherit;  
+}
+
+.select::-ms-expand {
+     display: none;
+ }
+
+.select:hover {
+     border-color: #888;
+ }
+
+.select:focus {
+     border-color: #aaa;
+     box-shadow: 0 0 0 3px -moz-mac-focusring;
+     color: #222;
+     outline: none;
+ }
+
+.select option {
+     font-weight: normal;
+ }
+
+ *[dir="rtl"] .select,
+ :root:lang(ar) .select,
+ :root:lang(iw) .select {
+     background-position: left .7em top 50%, 0 0;
+     padding: .6em .8em .5em 1.4em;
+ }
+
+.tabletMenu .arrow {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    color: #000;
+    font-size: 12px;
+    user-select: none;
+}
+
+.authButtons {
+    height: 64px;
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.burgerMenu {
+    margin-left: 20px;
+    cursor: pointer;
+}
+
+.navLink{
+    color: #6A0BFF;
+}

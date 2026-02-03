@@ -1,0 +1,38 @@
+.container {
+    display: grid;
+    margin-block: 40px;
+    gap: 20px;
+}
+
+@media (max-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1;
+    }
+}
+
+@media (min-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr 392px;
+        grid-template-rows: 1;
+    }
+}
+
+.title {
+    font-size: 34px;
+}
+
+.link {
+    margin-top: 24px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.linkText {
+    color: #6A0BFF;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    margin-bottom: 0 !important;
+}

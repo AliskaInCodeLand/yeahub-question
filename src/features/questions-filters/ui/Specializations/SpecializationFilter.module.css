@@ -1,0 +1,17 @@
+.title {
+    font-size: 14px;
+    line-height: 120%;
+    font-weight: 400;
+    padding: 0;
+    margin: 0;
+}
+
+.moreOption {
+    color: #5509CC;
+    font-weight: 400;
+    font-size: 14px;
+    margin: 0;
+    cursor: pointer;
+    line-height: 120%;
+    align-self: end;
+}

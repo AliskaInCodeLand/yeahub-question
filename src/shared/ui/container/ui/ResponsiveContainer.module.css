@@ -1,0 +1,22 @@
+.container {
+    margin-inline: 10px;
+}
+
+.splitPosition {
+    margin-inline: 10px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+@media (min-width: 768px) {
+    .container, .splitPosition {
+        margin-inline: 30px;
+    }
+}
+
+@media (min-width: 1440px) {
+    .container, .splitPosition{
+        margin-inline: 122px;
+    }
+}

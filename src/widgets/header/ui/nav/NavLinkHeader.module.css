@@ -1,0 +1,8 @@
+.navLink {
+    color: #000;
+    padding-top: 0.4rem;
+}
+
+.navLink:hover{
+    color: #5509CC;
+}

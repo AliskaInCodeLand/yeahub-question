@@ -1,0 +1,56 @@
+.item {
+    line-height: 120%;
+    font-weight: 500;
+    height: 64px;
+    display: flex;
+    align-items: center;
+    position: relative;
+    padding-left: 16px;
+    font-size: 20px;
+    justify-content: space-between;
+    cursor: pointer;
+}
+
+.item::before{
+    content: ' ';
+    position: absolute;
+    top: 45%;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #5533FF;
+}
+
+.info {
+    display: flex;
+    gap: 40px;
+}
+
+p{
+    line-height: 20px;
+}
+
+.infoText {
+    padding: 6px 10px;
+    background-color: #F8F8F8;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 100%;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.infoNumber {
+    padding: 2px 4px;
+    color: white;
+    background-color: #6A0BFF;
+
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+}
+

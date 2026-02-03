@@ -1,0 +1,33 @@
+.info {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.infoText {
+    padding: 6px 10px;
+    background-color: #F8F8F8;
+    font-weight: 500;
+    font-size: 14px;
+    border-radius: 8px;
+    height: 33px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+}
+
+.infoNumber {
+    padding: 2px 4px;
+    color: white;
+    background-color: #6A0BFF;
+
+    border-radius: 4px;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 0;
+}
+
+.title {
+    line-height: 120% !important;
+}

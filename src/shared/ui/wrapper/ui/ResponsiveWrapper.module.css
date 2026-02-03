@@ -1,0 +1,12 @@
+.wrapper {
+    background: #FFFFFF;
+    box-shadow: 0px 4px 10px rgba(106, 99, 118, 0.1);
+    display: block;
+    min-width: 100%;
+    padding: 20px 24px;
+    border: none;
+    outline: none;
+    border-radius: 24px;
+    align-self: self-start;
+}
+
